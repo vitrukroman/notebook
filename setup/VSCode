@@ -13,5 +13,4 @@
 launch.json
 "cwd": "${fileDirname}" -> "cwd": "${workspaceFolder}"
 "program": "${workspaceFolder}/main"
-"configurations.logging":  { "moduleLoad": false },
-9. create in.txt
+in "configurations" -> "logging":  { "moduleLoad": false },
