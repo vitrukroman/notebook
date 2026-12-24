@@ -17,3 +17,4 @@ launch.json
 "cwd": "${fileDirname}" -> "cwd": "${workspaceFolder}"
 "program": "${workspaceFolder}/main"
 in "configurations" -> "logging":  { "moduleLoad": false },
+9. CMD + , -> cpp standard -> C++23
