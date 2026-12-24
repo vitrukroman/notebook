@@ -6,8 +6,8 @@
 6. task.json args
 -DLOCAL
 -D_GLIBCXX_ASSERTIONS
-"${file}" → "${workspaceFolder}/main.cpp"
-"${fileDirname}/${fileBasenameNoExtension}" (рядок після "-o") → "${workspaceFolder}/main"
+"${file}" -> "${workspaceFolder}/main.cpp"
+"${fileDirname}/${fileBasenameNoExtension}" -> "${workspaceFolder}/main"
 7. touch in.txt
 8. CMD + SHIFT + P -> C/C++: Add Debug Configuration -> g++14 
 launch.json
