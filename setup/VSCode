@@ -4,8 +4,11 @@
 4. CMD + SHIFT + P -> Configure Snipper -> task template
 5. Clang_format_fallback_style -> LLVM
 6. task.json args
+-std=c++23
 -DLOCAL
 -D_GLIBCXX_ASSERTIONS
+-fsanitize=undefined
+-fsanitize-undefined-trap-on-error
 "${file}" -> "${workspaceFolder}/main.cpp"
 "${fileDirname}/${fileBasenameNoExtension}" -> "${workspaceFolder}/main"
 7. touch in.txt
