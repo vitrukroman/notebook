@@ -1,5 +1,5 @@
 {
-  "cp template": {
+  "task template": {
     "prefix": "task",
     "body": [
       "#include <bits/stdc++.h>",
