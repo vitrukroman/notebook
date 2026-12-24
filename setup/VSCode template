@@ -1,0 +1,43 @@
+{
+  "cp template": {
+    "prefix": "task",
+    "body": [
+      "#include <bits/stdc++.h>",
+      "",
+      "using namespace std;",
+      "",
+      "#define FOR(i, a, b) for (int i = (a); i < (b); i++)",
+      "#define RFOR(i, a, b) for (int i = (a) - 1; i >= (b); i--)",
+      "#define SZ(a) int(a.size())",
+      "#define ALL(a) a.begin(), a.end()",
+      "#define PB push_back",
+      "#define F first",
+      "#define S second",
+      "",
+      "typedef long long LL;",
+      "typedef vector<int> VI;",
+      "typedef pair<int, int> PII;",
+      "typedef double db;",
+      "",
+      "void solve() {",
+      "  $0",
+      "}",
+      "",
+      "int main() {",
+      "  ios::sync_with_stdio(false);",
+      "  cin.tie(nullptr);",
+      "#ifdef LOCAL",
+      "  freopen(\"in.txt\", \"r\", stdin);",
+      "#endif",
+      "",
+      "  int t = 1;",
+      "  //  cin >> t;",
+      "  while (t--) {",
+      "    solve();",
+      "  }",
+      "",
+      "  return 0;",
+      "}"
+    ]
+  }
+}
