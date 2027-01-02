@@ -20,3 +20,4 @@ in "configurations" -> "logging":  { "moduleLoad": false },
 9. CMD + , -> cpp standard -> C++23
 10. CMD + , -> Auto Detect Color Scheme
 11. CMD + SHIFT + P -> C/C++: Select IntelliSense Configuration -> g++14
+12. CMD + , -> format on save
